@@ -10,6 +10,10 @@ A Liquid Glass desktop for Windows: Rainmeter widgets, a Windhawk taskbar and St
 
 Installed copies update themselves from the latest release. You can also run **TurkOS > Check for Updates** from the Start menu.
 
+## Taskbar in fullscreen
+
+The floating taskbar hides completely while a game or video is fullscreen, so it never covers the HUD or subtitles. Rest the pointer at the bottom edge for a moment to bring it back; it hides again as soon as you move away.
+
 ## Gobble the glass pet
 
 Gobble lives on your desktop. Click him to say hi, double-click to make him hop, and drag files onto him to feed him.
